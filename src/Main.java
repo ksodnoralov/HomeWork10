@@ -15,12 +15,12 @@ public class Main {
         System.out.println("Ф.И.О сотрудника - " + fullName);
 
         //Задание 2//
-        System.out.println(" ");
+        System.out.println("  ");
         System.out.println("Задание 2!");
         System.out.println("Ф.И.О сотрудника для заполнения отчета - " + fullName.toUpperCase());
 
         //Задание 3//
-        System.out.println(" ");
+        System.out.println("  ");
         System.out.println("Задание 3!");
         fullName = "Иванов Семён Семёнович";
         fullName = fullName.replace('ё', 'е');
